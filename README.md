@@ -4,7 +4,7 @@ A userscript that sends Apple Music links to the Music app and closes the browse
 
 ## Install
 
-You need a userscript manager like [Violentmonkey](https://violentmonkey.github.io/) or Tampermonkey. Then open the [raw script](https://github.com/sudoShiba/apple-music-open-in-app/raw/main/apple-music-open-in-app.user.js) to install it. Your browser will ask if it can open Music the first time. Tell it to always allow that, or the tab won't close by itself.
+You need a userscript manager like [Violentmonkey](https://violentmonkey.github.io/) or Tampermonkey. Then install it from [Greasy Fork](https://greasyfork.org/scripts/611416) or open the [raw script](https://github.com/sudoShiba/apple-music-open-in-app/raw/main/apple-music-open-in-app.user.js). Your browser will ask if it can open Music the first time. Tell it to always allow that, or the tab won't close by itself.
 
 ## Settings
 
