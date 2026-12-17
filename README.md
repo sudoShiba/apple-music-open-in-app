@@ -8,7 +8,7 @@ You need a userscript manager like [Violentmonkey](https://violentmonkey.github.
 
 ## Settings
 
-Set `CLOSE_TAB` to `false` if you want the tab to stay open, and change `CLOSE_DELAY_MS` to wait longer or shorter before it closes.
+Open any music.apple.com page and click the Violentmonkey (or Tampermonkey) icon. From its menu you can turn closing the tab on or off and change how long it waits before closing. The settings stay when the script updates.
 
 The redirect only happens when a page loads from scratch. Clicking through the website itself won't open the app.
 
